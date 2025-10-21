@@ -72,3 +72,15 @@ export type Review = {
     location: string;
     publishedDate: string;
 }
+
+export type MarketingCampaign = {
+    id: string;
+    name: string;
+    dateRange: string;
+    status: 'Active' | 'Completed' | 'Scheduled';
+    budget: number;
+    spent: number;
+    impressions: number;
+    clicks: number;
+    conversions: number;
+};

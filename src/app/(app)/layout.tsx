@@ -74,7 +74,7 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
                     </SidebarMenuButton>
                 </SidebarMenuItem>
                 <SidebarMenuItem>
-                    <Link href="/">
+                    <Link href="/login">
                         <SidebarMenuButton tooltip="Log Out">
                             <LogOut />
                             <span>Log Out</span>

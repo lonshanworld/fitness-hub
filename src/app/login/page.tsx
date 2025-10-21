@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Logo } from '@/components/Logo';
 import { LoginForm } from '@/components/auth/LoginForm';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Alert, AlertDescription } from '@/components/ui/alert';
 
 export default function LoginPage() {
   return (
@@ -15,17 +16,24 @@ export default function LoginPage() {
         </div>
         <Card>
           <CardHeader>
-            <CardTitle className="text-2xl">Welcome Back</CardTitle>
-            <CardDescription>Enter your credentials to access your account.</CardDescription>
+            <CardTitle className="text-2xl">Welcome back</CardTitle>
+            <CardDescription>Sign in to your account</CardDescription>
           </CardHeader>
           <CardContent>
             <LoginForm />
+            <Alert className="mt-4">
+              <AlertDescription>
+                <p className="font-bold">Demo accounts:</p>
+                <p>owner@example.com / password</p>
+                <p>trainer@example.com / password</p>
+              </AlertDescription>
+            </Alert>
           </CardContent>
         </Card>
         <p className="mt-4 text-center text-sm text-muted-foreground">
           Don't have an account?{' '}
           <Link href="/register" className="font-medium text-primary hover:underline">
-            Sign up
+            Sign Up
           </Link>
         </p>
       </div>

@@ -14,7 +14,7 @@ import { useState } from 'react';
 const navLinks = [
   { href: '#features', label: 'Features' },
   { href: '#pricing', label: 'Pricing' },
-  { href: '/dashboard', label: 'Dashboard' },
+  { href: '/login', label: 'Dashboard' },
 ];
 
 export function Header() {

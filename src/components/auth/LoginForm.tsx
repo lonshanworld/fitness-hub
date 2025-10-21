@@ -10,7 +10,7 @@ export function LoginForm() {
     <form className="grid gap-4">
       <div className="grid gap-2">
         <Label htmlFor="email">Email</Label>
-        <Input id="email" type="email" placeholder="m@example.com" required />
+        <Input id="email" type="email" placeholder="Enter your email" required />
       </div>
       <div className="grid gap-2">
         <div className="flex items-center">
@@ -19,10 +19,10 @@ export function LoginForm() {
             Forgot password?
           </Link>
         </div>
-        <Input id="password" type="password" required />
+        <Input id="password" type="password" placeholder="Enter your password" required />
       </div>
       <Button type="submit" className="w-full" asChild>
-        <Link href="/dashboard">Login</Link>
+        <Link href="/dashboard">Sign In</Link>
       </Button>
     </form>
   );

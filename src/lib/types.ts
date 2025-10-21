@@ -166,3 +166,28 @@ export type CustomerSentiment = {
     percentage: number;
     icon: React.ElementType;
 }
+
+export type SubscriptionPlan = {
+    id: string;
+    name: string;
+    recurring: string;
+    price: number;
+    expiresAfter: string;
+    features: string;
+    branch: string;
+};
+
+export type Branch = {
+    id: string;
+    name: string;
+    location: string;
+};
+
+export type ManagementUser = {
+    id: string;
+    name: string;
+    email: string;
+    role: string;
+    branch: string;
+    lastLogin: string;
+};

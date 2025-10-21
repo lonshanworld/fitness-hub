@@ -15,8 +15,8 @@ export default function RegisterPage() {
         </div>
         <Card>
           <CardHeader>
-            <CardTitle className="text-2xl">Create an Account</CardTitle>
-            <CardDescription>Enter your information to create your account.</CardDescription>
+            <CardTitle className="text-2xl">Welcome - Sign Up</CardTitle>
+            <CardDescription>Create your account</CardDescription>
           </CardHeader>
           <CardContent>
             <RegisterForm />
@@ -25,7 +25,7 @@ export default function RegisterPage() {
         <p className="mt-4 text-center text-sm text-muted-foreground">
           Already have an account?{' '}
           <Link href="/login" className="font-medium text-primary hover:underline">
-            Login
+            Sign In
           </Link>
         </p>
       </div>

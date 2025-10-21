@@ -84,3 +84,38 @@ export type MarketingCampaign = {
     clicks: number;
     conversions: number;
 };
+
+export type FinancialStat = {
+  name: string;
+  value: string;
+  icon: React.ElementType;
+}
+
+export type RevenueCategory = {
+  name: string;
+  amount: number;
+}
+
+export type ProfitAndLossCategory = {
+  name: string;
+  amount: number;
+  percentage: number;
+}
+
+export type Subscription = {
+    id: string;
+    billingDate: string;
+    plan: string;
+    startedOn: string;
+    description: string;
+    amount: number;
+}
+
+export type Transaction = {
+    id: string;
+    date: string;
+    description: string;
+    category: string;
+    amount: number;
+    type: 'income' | 'expense';
+}

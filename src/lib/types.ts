@@ -43,3 +43,15 @@ export type Activity = {
   description: string;
   timestamp: string;
 };
+
+export type Staff = {
+  id: string;
+  name: string;
+  gender: 'M' | 'F';
+  department: string;
+  role: string;
+  salary: number;
+  status: 'Active' | 'Inactive';
+  joinDate: string;
+  lastActive: string;
+}

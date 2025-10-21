@@ -1,4 +1,4 @@
-import type { Customer, Trainer, Appointment, Activity } from './types';
+import type { Customer, Trainer, Appointment, Activity, Staff } from './types';
 
 export const customers: Customer[] = [
   {
@@ -193,7 +193,7 @@ export const trainers: Trainer[] = [
     appointments: 35,
     revenue: 0,
     salary: 15000,
-    status: 'Active',
+    status: 'Inactive',
     joinDate: 'Mar 25, 2025',
     lastActive: 'Jun 9, 2026'
   },
@@ -208,7 +208,7 @@ export const trainers: Trainer[] = [
     appointments: 18,
     revenue: 0,
     salary: 15000,
-    status: 'Active',
+    status: 'Inactive',
     joinDate: 'Apr 1, 2025',
     lastActive: 'Jun 9, 2026'
   },
@@ -223,7 +223,7 @@ export const trainers: Trainer[] = [
     appointments: 30,
     revenue: 0,
     salary: 25000,
-    status: 'Active',
+    status: 'Inactive',
     joinDate: 'Apr 7, 2025',
     lastActive: 'Jun 9, 2026'
   },
@@ -238,7 +238,7 @@ export const trainers: Trainer[] = [
     appointments: 15,
     revenue: 0,
     salary: 15000,
-    status: 'Active',
+    status: 'Inactive',
     joinDate: 'Apr 14, 2025',
     lastActive: 'Jun 9, 2026'
   },
@@ -291,26 +291,27 @@ export const recentActivity: Activity[] = [
   { id: '4', description: 'Alice Johnson left a 5-star review.', timestamp: '1 day ago' },
 ];
 
-export const staff = [
+export const staff: Staff[] = [
     {
         id: 'staff-1',
-        name: 'Manager Mike',
-        email: 'mike.m@example.com',
-        role: 'Admin',
-        status: 'Active',
+        name: 'Staff Test',
+        gender: 'M',
+        department: 'General',
+        role: 'Staff',
+        salary: 15000,
+        status: 'Inactive',
+        joinDate: 'Aug 3, 2025',
+        lastActive: 'Aug 3, 2025',
     },
     {
         id: 'staff-2',
-        name: 'Receptionist Rita',
-        email: 'rita.r@example.com',
+        name: 'Nina Sutarher',
+        gender: 'M',
+        department: 'Management',
         role: 'Staff',
+        salary: 30000,
         status: 'Active',
+        joinDate: 'Aug 3, 2025',
+        lastActive: 'Aug 3, 2025',
     },
-     {
-        id: 'staff-3',
-        name: 'Trainer John Carter',
-        email: 'john.c@example.com',
-        role: 'Trainer',
-        status: 'Active',
-    }
 ];

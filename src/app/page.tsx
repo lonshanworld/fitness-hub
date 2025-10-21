@@ -1,8 +1,9 @@
 import { Header } from '@/components/landing/Header';
 import { Hero } from '@/components/landing/Hero';
 import { Features } from '@/components/landing/Features';
-import { Testimonials } from '@/components/landing/Testimonials';
+import { Pricing } from '@/components/landing/Pricing';
 import { Footer } from '@/components/landing/Footer';
+import { CTA } from '@/components/landing/CTA';
 
 export default function LandingPage() {
   return (
@@ -11,7 +12,8 @@ export default function LandingPage() {
       <main className="flex-1">
         <Hero />
         <Features />
-        <Testimonials />
+        <Pricing />
+        <CTA />
       </main>
       <Footer />
     </div>

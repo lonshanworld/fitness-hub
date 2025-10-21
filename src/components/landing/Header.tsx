@@ -13,7 +13,8 @@ import { useState } from 'react';
 
 const navLinks = [
   { href: '#features', label: 'Features' },
-  { href: '#testimonials', label: 'Testimonials' },
+  { href: '/pricing', label: 'Pricing' },
+  { href: '/dashboard', label: 'Dashboard' },
 ];
 
 export function Header() {
@@ -24,7 +25,7 @@ export function Header() {
       <div className="container flex h-16 max-w-screen-2xl items-center justify-between">
         <Link href="/" className="flex items-center gap-2 font-bold text-lg">
           <Logo className="h-6 w-6 text-primary" />
-          <span className="font-headline">Fitness Hub</span>
+          <span className="font-headline">out.software</span>
         </Link>
         
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
@@ -41,7 +42,7 @@ export function Header() {
 
         <div className="hidden md:flex items-center gap-4">
           <Button variant="ghost" asChild>
-            <Link href="/login">Login</Link>
+            <Link href="/login">Log In</Link>
           </Button>
           <Button asChild>
             <Link href="/register">Get Started</Link>
@@ -59,7 +60,7 @@ export function Header() {
               <div className="flex flex-col gap-6 pt-10">
                 <Link href="/" className="flex items-center gap-2 font-bold text-lg" onClick={() => setSheetOpen(false)}>
                   <Logo className="h-6 w-6 text-primary" />
-                  <span className="font-headline">Fitness Hub</span>
+                  <span className="font-headline">out.software</span>
                 </Link>
                 <nav className="flex flex-col items-start gap-4 text-lg font-medium">
                   {navLinks.map((link) => (
@@ -75,7 +76,7 @@ export function Header() {
                 </nav>
                 <div className="flex flex-col gap-4 mt-4">
                   <Button variant="ghost" asChild>
-                    <Link href="/login">Login</Link>
+                    <Link href="/login">Log In</Link>
                   </Button>
                   <Button asChild>
                     <Link href="/register">Get Started</Link>

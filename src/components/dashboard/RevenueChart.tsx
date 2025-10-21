@@ -25,7 +25,7 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select';
-import { chartData } from '@/lib/dashboard-data';
+import { chartData } from '@/lib/dashboard-data.tsx';
 import { useState } from 'react';
 import { Button } from '../ui/button';
 

@@ -6,7 +6,7 @@ import {
   CardTitle,
 } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
-import { topTrainers } from '@/lib/dashboard-data';
+import { topTrainers } from '@/lib/dashboard-data.tsx';
 
 export function TopTrainers() {
   return (

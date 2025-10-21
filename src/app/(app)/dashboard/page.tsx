@@ -29,7 +29,7 @@ import {
   activityMetrics,
   performanceMetrics,
   mainMetrics,
-} from '@/lib/dashboard-data';
+} from '@/lib/dashboard-data.tsx';
 import { OverviewCard } from '@/components/dashboard/OverviewCard';
 import { ActivityCard } from '@/components/dashboard/ActivityCard';
 import { MetricGrid } from '@/components/dashboard/MetricGrid';

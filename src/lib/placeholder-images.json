@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A person working out in a modern gym.",
+      "imageUrl": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmaXRuZXNzJTIwZ3ltfGVufDB8fHx8MTc2MDk4ODcyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness gym"
+    },
+    {
+      "id": "feature-1",
+      "description": "Personal trainer assisting a client.",
+      "imageUrl": "https://images.unsplash.com/photo-1619361728853-2542f3864532?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uYWwlMjB0cmFpbmVyfGVufDB8fHx8MTc2MTA0Mzc1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "personal trainer"
+    },
+    {
+      "id": "feature-2",
+      "description": "A group fitness class in session.",
+      "imageUrl": "https://images.unsplash.com/photo-1517130038641-a774d04afb3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmaXRuZXNzJTIwY2xhc3N8ZW58MHx8fHwxNzYxMDQzNzU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness class"
+    },
+    {
+      "id": "feature-3",
+      "description": "Healthy meal plan.",
+      "imageUrl": "https://images.unsplash.com/photo-1505253716362-afaea1d3d1af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoZWFsdGh5JTIwZm9vZHxlbnwwfHx8fDE3NjEwNDM3NTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthy food"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "A smiling person after a workout.",
+      "imageUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzbWlsaW5nJTIwcGVyc29ufGVufDB8fHx8MTc2MTAzOTUxNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling person"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "A person showing progress.",
+      "imageUrl": "https://images.unsplash.com/photo-1738524108259-c5019064f68b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmaXRuZXNzJTIwcHJvZ3Jlc3N8ZW58MHx8fHwxNzYxMDQzNzU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness progress"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "A happy gym member.",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoYXBweSUyMHBlcnNvbnxlbnwwfHx8fDE3NjA5NDgwNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "happy person"
+    },
+    {
+      "id": "trainer-1",
+      "description": "Profile picture of a fitness trainer.",
+      "imageUrl": "https://images.unsplash.com/photo-1616279969722-d81a5a3944ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmaXRuZXNzJTIwdHJhaW5lcnxlbnwwfHx8fDE3NjA5ODIxMjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fitness trainer"
+    },
+    {
+      "id": "trainer-2",
+      "description": "Profile picture of a yoga instructor.",
+      "imageUrl": "https://images.unsplash.com/photo-1554244933-d876deb6b2ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx5b2dhJTIwaW5zdHJ1Y3RvcnxlbnwwfHx8fDE3NjEwMzU3NDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yoga instructor"
+    },
+    {
+      "id": "trainer-3",
+      "description": "Profile picture of a cardio coach.",
+      "imageUrl": "https://images.unsplash.com/photo-1716041040048-228dbae7b6ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXJkaW8lMjBjb2FjaHxlbnwwfHx8fDE3NjEwNDM3NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cardio coach"
+    },
+    {
+      "id": "trainer-4",
+      "description": "Profile picture of a strength trainer.",
+      "imageUrl": "https://images.unsplash.com/photo-1538134764063-789a8eaf6e74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdHJlbmd0aCUyMHRyYWluZXJ8ZW58MHx8fHwxNzYxMDQzNzU2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "strength trainer"
+    },
+    {
+      "id": "trainer-5",
+      "description": "Profile picture of a nutritionist.",
+      "imageUrl": "https://images.unsplash.com/photo-1498837167922-ddd27525d352?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxudXRyaXRpb25pc3R8ZW58MHx8fHwxNzYxMDA0OTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nutritionist"
+    },
+    {
+      "id": "trainer-6",
+      "description": "Profile picture of a pilates instructor.",
+      "imageUrl": "https://images.unsplash.com/photo-1717500252780-036bfd89f810?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwaWxhdGVzJTIwaW5zdHJ1Y3RvcnxlbnwwfHx8fDE3NjEwNDM3NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pilates instructor"
+    }
+  ]
 }

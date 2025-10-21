@@ -11,7 +11,7 @@ export function Footer() {
           <div className="space-y-4 col-span-2 md:col-span-1 lg:col-span-2">
             <Link href="/" className="flex items-center gap-2 font-bold text-lg">
               <Logo className="h-6 w-6 text-primary" />
-              <span className="font-headline">out.software</span>
+              <span className="font-headline">Fitness Hub</span>
             </Link>
             <p className="text-muted-foreground text-sm max-w-xs">
               Empowering gym owners with AI-powered automation to boost revenue and streamline operations.
@@ -59,7 +59,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 pt-8 border-t flex flex-col sm:flex-row items-center justify-between">
-          <p className="text-xs text-muted-foreground">&copy; {new Date().getFullYear()} Outware AI. All rights reserved.</p>
+          <p className="text-xs text-muted-foreground">&copy; {new Date().getFullYear()} Fitness Hub. All rights reserved.</p>
         </div>
       </div>
     </footer>

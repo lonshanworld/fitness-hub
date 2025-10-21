@@ -25,7 +25,7 @@ export function Header() {
       <div className="container flex h-16 max-w-screen-2xl items-center justify-between">
         <Link href="/" className="flex items-center gap-2 font-bold text-lg">
           <Logo className="h-6 w-6 text-primary" />
-          <span className="font-headline">out.software</span>
+          <span className="font-headline">Fitness Hub</span>
         </Link>
         
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
@@ -60,7 +60,7 @@ export function Header() {
               <div className="flex flex-col gap-6 pt-10">
                 <Link href="/" className="flex items-center gap-2 font-bold text-lg" onClick={() => setSheetOpen(false)}>
                   <Logo className="h-6 w-6 text-primary" />
-                  <span className="font-headline">out.software</span>
+                  <span className="font-headline">Fitness Hub</span>
                 </Link>
                 <nav className="flex flex-col items-start gap-4 text-lg font-medium">
                   {navLinks.map((link) => (

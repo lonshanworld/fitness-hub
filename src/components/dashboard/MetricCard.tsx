@@ -1,19 +1,21 @@
 import {
   Card,
   CardContent,
+  CardDescription,
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
 import type { ReactNode } from 'react';
 
 type MetricCardProps = {
-  icon: ReactNode;
+  icon?: ReactNode;
   title: string;
   value: string;
-  change: string;
+  change?: string;
+  footer?: string;
 };
 
-export function MetricCard({ icon, title, value, change }: MetricCardProps) {
+export function MetricCard({ icon, title, value, change, footer }: MetricCardProps) {
   return (
     <Card>
       <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
@@ -22,7 +24,8 @@ export function MetricCard({ icon, title, value, change }: MetricCardProps) {
       </CardHeader>
       <CardContent>
         <div className="text-2xl font-bold">{value}</div>
-        <p className="text-xs text-muted-foreground">{change}</p>
+        {change && <p className="text-xs text-muted-foreground">{change}</p>}
+        {footer && <p className="text-xs text-muted-foreground mt-1">{footer}</p>}
       </CardContent>
     </Card>
   );

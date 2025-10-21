@@ -7,7 +7,11 @@ export type Customer = {
   daysSinceLastActivity: number;
   spent: number;
   averageRating?: number;
-  status: 'Active' | 'Churned';
+  status: 'Active' | 'Churned' | 'Inactive';
+  plan: string;
+  lastLogin: string;
+  joinDate: string;
+  branch: string;
 };
 
 export type Trainer = {

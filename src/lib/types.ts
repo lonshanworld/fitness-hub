@@ -20,6 +20,14 @@ export type Trainer = {
   avatar: string;
   specialization: string;
   availability: string;
+  gender: 'M' | 'F';
+  age: number | null;
+  appointments: number;
+  revenue: number;
+  salary: number;
+  status: 'Active' | 'Inactive';
+  joinDate: string;
+  lastActive: string;
 };
 
 export type Appointment = {

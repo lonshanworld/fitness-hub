@@ -1,4 +1,4 @@
-import type { Customer, Trainer, Appointment, Activity, Staff } from './types';
+import type { Customer, Trainer, Appointment, Activity, Staff, Review } from './types';
 
 export const customers: Customer[] = [
   {
@@ -315,3 +315,166 @@ export const staff: Staff[] = [
         lastActive: 'Aug 3, 2025',
     },
 ];
+
+export const reviews: Review[] = [
+    {
+        id: '1',
+        reviewer: {
+            name: 'P 19',
+            avatar: 'https://i.pravatar.cc/150?u=p19',
+            reviewsCount: 224,
+            isLocalGuide: true
+        },
+        rating: 3,
+        text: 'อุปกรณ์ดี แต่ร้อน และมีน้ำหอมฉีด auto ตลอด ฉุนครับ และพนักงานขี้หลี ไม่ผ่านครับอันนี้ เพราะมาหลีแฟนผมตอนที่ผมเข้าห้องน้ำ ไม่เป็นมืออาชีพครับ',
+        timestamp: '4 months ago',
+        sentiment: 'NEUTRAL',
+        url: '#',
+        location: 'V9R8+RRM, Wichit, Mueang Phuket District, Phuket 83000, Thailand',
+        publishedDate: '6/17/2025'
+    },
+    {
+        id: '2',
+        reviewer: {
+            name: 'Reupob Upatising',
+            avatar: 'https://i.pravatar.cc/150?u=reupob',
+            reviewsCount: 1,
+            isLocalGuide: false
+        },
+        rating: 5,
+        text: '',
+        timestamp: '4 months ago',
+        sentiment: 'POSITIVE',
+        url: '#',
+        location: 'Phuket, Thailand',
+        publishedDate: '6/17/2025'
+    },
+    {
+        id: '3',
+        reviewer: {
+            name: 'Rut Coffee',
+            avatar: 'https://i.pravatar.cc/150?u=rut',
+            reviewsCount: 1,
+            isLocalGuide: false
+        },
+        rating: 5,
+        text: '',
+        timestamp: '4 months ago',
+        sentiment: 'POSITIVE',
+        url: '#',
+        location: 'Phuket, Thailand',
+        publishedDate: '6/17/2025'
+    },
+    {
+        id: '4',
+        reviewer: {
+            name: 'นักเดินทาง สุภาพบุรุษนักฝัน',
+            avatar: 'https://i.pravatar.cc/150?u=gentleman',
+            reviewsCount: 1,
+            isLocalGuide: false
+        },
+        rating: 5,
+        text: 'ครบที่เดียวสุดยอด',
+        timestamp: '5 months ago',
+        sentiment: 'POSITIVE',
+        url: '#',
+        location: 'Phuket, Thailand',
+        publishedDate: '5/17/2025'
+    },
+    {
+        id: '5',
+        reviewer: {
+            name: 'James tv',
+            avatar: 'https://i.pravatar.cc/150?u=james',
+            reviewsCount: 1,
+            isLocalGuide: false
+        },
+        rating: 1,
+        text: 'ร้อนชิบหาย ไม่ปรับปรุงห่าอะไรเลย ไครจะมาเล่นช่วงบ่ายถึงเย็นบอกเลยเหมือนตกนรก แสบตามากๆแดดส่องโคตรแรง ช่วง 4-5โมง',
+        timestamp: '5 months ago',
+        sentiment: 'NEGATIVE',
+        url: '#',
+        location: 'Phuket, Thailand',
+        publishedDate: '5/17/2025'
+    },
+    {
+        id: '6',
+        reviewer: {
+            name: 'Peanwat Utchin',
+            avatar: 'https://i.pravatar.cc/150?u=peanwat',
+            reviewsCount: 1,
+            isLocalGuide: false
+        },
+        rating: 1,
+        text: '',
+        timestamp: '5 months ago',
+        sentiment: 'NEGATIVE',
+        url: '#',
+        location: 'Phuket, Thailand',
+        publishedDate: '5/17/2025'
+    },
+    {
+        id: '7',
+        reviewer: {
+            name: 'Tayawee Supan',
+            avatar: 'https://i.pravatar.cc/150?u=tayawee',
+            reviewsCount: 1,
+            isLocalGuide: false
+        },
+        rating: 5,
+        text: 'ทดลองไปเล่น 3 วันในช่วงเย็นของวันธรรมดา คนไม่ได้เยอะมาก เครื่องเล่นอาจจะไม่หลากหลาย แต่ครบถ้วนและเพียงพอ พนักงานให้คำแนะนำดี มีอาหารเสริม Fitwhey ขายด้วยครับ ราคาดีเลย ห้องน้ำสะอาด ส่วนล๊อกเกอร์ต้องนำกุญแจมาล๊อคเองครับ',
+        timestamp: '5 months ago',
+        sentiment: 'POSITIVE',
+        url: '#',
+        location: 'Phuket, Thailand',
+        publishedDate: '5/17/2025'
+    },
+    {
+        id: '8',
+        reviewer: {
+            name: 'Phanthep Teerapornpat',
+            avatar: 'https://i.pravatar.cc/150?u=phanthep',
+            reviewsCount: 1,
+            isLocalGuide: false
+        },
+        rating: 5,
+        text: '',
+        timestamp: '6 months ago',
+        sentiment: 'POSITIVE',
+        url: '#',
+        location: 'Phuket, Thailand',
+        publishedDate: '4/17/2025'
+    },
+    {
+        id: '9',
+        reviewer: {
+            name: 'Boonchanok Poplange',
+            avatar: 'https://i.pravatar.cc/150?u=boonchanok',
+            reviewsCount: 1,
+            isLocalGuide: false
+        },
+        rating: 5,
+        text: '',
+        timestamp: '6 months ago',
+        sentiment: 'POSITIVE',
+        url: '#',
+        location: 'Phuket, Thailand',
+        publishedDate: '4/17/2025'
+    },
+    {
+        id: '10',
+        reviewer: {
+            name: 'Suriya Phangyoi',
+            avatar: 'https://i.pravatar.cc/150?u=suriya',
+            reviewsCount: 1,
+            isLocalGuide: false
+        },
+        rating: 1,
+        text: 'วันนี้ขอตำหนิพนักงาน Jetts Fitness สาขาเซ็นทรัลภูเก็ต คือเราจะพาเพื่อนไปสมัคร แต่พนักงานแจ้งว่าวันนี้สมัครไม่ได้แล้ว ค่อยมาใหม่วันพรุ่งนี้ โดยเราสอบถามไปว่าสามารถทดลองเล่นก่อน 1 วันได้หรือไม่ เพราะเรากับเพื่อนแต่งตัวพร้อมที่จะมาเล่นฟิตเนสวันนี้ แต่กลับถูกปฏิเสธไม่ให้เล่นเพราะจะไปรบกวนสมาชิกคนอื่น ทั้งๆที่หน้าเว็บไซต์ก็สามารถลงทะเบียนทดลองเล่นฟรี 3 วันที่คลับใกล้บ้าน พนักงานมัวแต่เล่นโทรศัพท์ไม่ให้ความสนใจลูกค้า ไม่มีคำแนะนำและไม่มีความพร้อมที่จะให้บริการ ไม่น่ารักกับลูกค้า ผิดหวังมากๆ ไม่ให้สมัครสมาชิก ไม่ให้ทดลองเล่น ไม่ต้อนรับลูกค้า ทุกครั้งที่เข้าฟิตเนสเราจ่ายเงินนะคะไม่ได้อยากจะเล่นฟรี',
+        timestamp: '6 months ago',
+        sentiment: 'NEGATIVE',
+        url: '#',
+        location: 'Phuket, Thailand',
+        publishedDate: '4/17/2025'
+    },
+]

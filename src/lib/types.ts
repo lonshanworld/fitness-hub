@@ -55,3 +55,20 @@ export type Staff = {
   joinDate: string;
   lastActive: string;
 }
+
+export type Review = {
+    id: string;
+    reviewer: {
+        name: string;
+        avatar: string;
+        reviewsCount: number;
+        isLocalGuide: boolean;
+    };
+    rating: number;
+    text: string;
+    timestamp: string;
+    sentiment: 'POSITIVE' | 'NEGATIVE' | 'NEUTRAL' | 'MIXED';
+    url: string;
+    location: string;
+    publishedDate: string;
+}

@@ -133,3 +133,36 @@ export type SalesDistributionSource = {
     percentage: number;
     fill: string;
 }
+
+export type AiInsightStat = {
+    name: string;
+    value: string;
+    icon: React.ElementType;
+}
+
+export type ChurnPredictor = {
+    name: string;
+    importance: number;
+    impact: 'High' | 'Medium' | 'Low';
+    value: number;
+}
+
+export type RiskyMember = {
+    id: string;
+    name: string;
+    initials: string;
+    churnRisk: number;
+}
+
+export type PlanPerformance = {
+    name: string;
+    members: number;
+    retention: number;
+}
+
+export type CustomerSentiment = {
+    name: 'ERROR' | 'NEUTRAL' | 'NEGATIVE' | 'POSITIVE' | 'MIXED';
+    count: number;
+    percentage: number;
+    icon: React.ElementType;
+}

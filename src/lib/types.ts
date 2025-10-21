@@ -119,3 +119,17 @@ export type Transaction = {
     amount: number;
     type: 'income' | 'expense';
 }
+
+export type AnalyticsStat = {
+    name: string;
+    value: string;
+    change: string;
+    icon: React.ElementType;
+}
+
+export type SalesDistributionSource = {
+    name: string;
+    amount: number;
+    percentage: number;
+    fill: string;
+}

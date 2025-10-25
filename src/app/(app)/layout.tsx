@@ -58,7 +58,7 @@ function AppLayoutContent({ children }: { children: React.ReactNode }) {
         <SidebarHeader>
           <Link href="/dashboard" className="flex items-center gap-2 font-bold text-lg">
             <Logo className="w-7 h-7 text-primary" />
-            {state === 'expanded' && <span className="font-headline">Outware AI</span>}
+            {state === 'expanded' && <span className="font-headline">Fitness Hub</span>}
           </Link>
         </SidebarHeader>
         <SidebarContent>
@@ -103,7 +103,7 @@ function AppLayoutContent({ children }: { children: React.ReactNode }) {
             </SidebarMenuItem>
             <SidebarMenuItem>
               <p className="text-xs text-muted-foreground px-2 group-data-[collapsible=icon]:hidden">
-                © 2025 Outware AI
+                © 2025 Fitness Hub
               </p>
             </SidebarMenuItem>
           </SidebarMenu>

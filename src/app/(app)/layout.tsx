@@ -20,7 +20,6 @@ import {
   Award,
   Shield,
   Calendar,
-  LogOut,
   Settings,
   Star,
   Megaphone,
@@ -31,7 +30,7 @@ import {
 import { Logo } from '@/components/Logo';
 import { AppHeader } from '@/components/AppHeader';
 
-const navItems = [
+const mainNavItems = [
   { href: '/dashboard', icon: LayoutDashboard, label: 'Dashboard' },
   { href: '/customers', icon: Users, label: 'Members' },
   { href: '/trainers', icon: Award, label: 'Trainers' },
@@ -41,12 +40,9 @@ const navItems = [
   { href: '/marketing', icon: Megaphone, label: 'Marketing' },
   { href: '/accounting', icon: Banknote, label: 'Accounting' },
   { href: '/analytics', icon: AreaChart, label: 'Analytics' },
+  { href: '/ai-insights', icon: Lightbulb, label: 'AI Insights' },
+  { href: '/management', icon: Settings, label: 'Management' },
 ];
-
-const managementItems = [
-    { href: '/ai-insights', icon: Lightbulb, label: 'AI Insights' },
-    { href: '/management', icon: Settings, label: 'Management' },
-]
 
 function AppLayoutContent({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -61,24 +57,9 @@ function AppLayoutContent({ children }: { children: React.ReactNode }) {
             {state === 'expanded' && <span className="font-headline">Fitness Hub</span>}
           </Link>
         </SidebarHeader>
-        <SidebarContent>
+        <SidebarContent className='flex-1 overflow-y-auto'>
           <SidebarMenu>
-            {navItems.map((item) => (
-              <SidebarMenuItem key={item.href}>
-                <Link href={item.href}>
-                  <SidebarMenuButton
-                    isActive={pathname.startsWith(item.href)}
-                    tooltip={item.label}
-                  >
-                    <item.icon />
-                    <span>{item.label}</span>
-                  </SidebarMenuButton>
-                </Link>
-              </SidebarMenuItem>
-            ))}
-          </SidebarMenu>
-          <SidebarMenu>
-             {managementItems.map((item) => (
+            {mainNavItems.map((item) => (
               <SidebarMenuItem key={item.href}>
                 <Link href={item.href}>
                   <SidebarMenuButton
